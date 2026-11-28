@@ -1,35 +1,54 @@
 {
-  "builtAt": "2026-11-28T17:10:00Z",
-  "articles": 4356,
+  "builtAt": "2026-11-28T23:58:44Z",
+  "articles": 4359,
   "sources": 14,
-  "rendered": 4356,
+  "rendered": 4359,
   "live": {
-    "storiesToday": 4,
-    "storiesWeek": 237,
+    "storiesToday": 3,
+    "storiesWeek": 238,
     "cvesWeek": 13,
     "sourcesOk": 14,
     "sourcesTotal": 14
   },
   "lead": {
-    "id": "f8b6c594d05d410830ab91be48dadcdf",
-    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "id": "0682af214998d4165c4dc3cad7dc588f",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
     "domain": "bleepingcomputer.com",
-    "snippet": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.",
-    "author": "Bill Toulas",
-    "date": "2026-11-28T15:32:49Z",
-    "slug": "q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat-f8b6c594",
+    "snippet": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access…",
+    "author": "Lawrence Abrams",
+    "date": "2026-11-28T17:45:59Z",
+    "slug": "college-board-confirms-data-breach-after-unauthorized-password-changes-0682af21",
     "sourceId": "bleepingcomputer",
     "sourceName": "BleepingComputer",
     "sourceHome": "https://www.bleepingcomputer.com/",
     "short": "BC",
     "hue": 8,
     "topics": [
-      "malware"
+      "breach"
     ],
     "cves": []
   },
   "feed": [
+    {
+      "id": "0682af214998d4165c4dc3cad7dc588f",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "domain": "bleepingcomputer.com",
+      "snippet": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access…",
+      "author": "Lawrence Abrams",
+      "date": "2026-11-28T17:45:59Z",
+      "slug": "college-board-confirms-data-breach-after-unauthorized-password-changes-0682af21",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "short": "BC",
+      "hue": 8,
+      "topics": [
+        "breach"
+      ],
+      "cves": []
+    },
     {
       "id": "f8b6c594d05d410830ab91be48dadcdf",
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
@@ -1093,26 +1112,28 @@
       "hue": 150,
       "topics": [],
       "cves": []
-    },
-    {
-      "id": "b3616f63d2b41c9dc02dccb5e0b42199",
-      "title": "People are willing to pay to vanish from search results",
-      "url": "https://www.helpnetsecurity.com/2026/11/26/incogni-online-privacy-concerns-report/",
-      "domain": "helpnetsecurity.com",
-      "snippet": "More than half of U.S. adults would like to see a log of everyone who has searched for their name online. In a survey of…",
-      "author": "Anamarija Pogorelec",
-      "date": "2026-11-26T05:00:06Z",
-      "slug": "people-are-willing-to-pay-to-vanish-from-search-results-b3616f63",
-      "sourceId": "helpnetsecurity",
-      "sourceName": "Help Net Security",
-      "sourceHome": "https://www.helpnetsecurity.com/",
-      "short": "HN",
-      "hue": 150,
-      "topics": [],
-      "cves": []
     }
   ],
   "rail": [
+    {
+      "id": "0682af214998d4165c4dc3cad7dc588f",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "domain": "bleepingcomputer.com",
+      "snippet": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access…",
+      "author": "Lawrence Abrams",
+      "date": "2026-11-28T17:45:59Z",
+      "slug": "college-board-confirms-data-breach-after-unauthorized-password-changes-0682af21",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "short": "BC",
+      "hue": 8,
+      "topics": [
+        "breach"
+      ],
+      "cves": []
+    },
     {
       "id": "f8b6c594d05d410830ab91be48dadcdf",
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
@@ -1239,23 +1260,6 @@
       "hue": 275,
       "topics": [],
       "cves": []
-    },
-    {
-      "id": "0b5d82f7ad3e712fc950e7e6484a3796",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "domain": "bleepingcomputer.com",
-      "snippet": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the…",
-      "author": "Lawrence Abrams",
-      "date": "2026-11-27T15:09:40Z",
-      "slug": "us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach-0b5d82f7",
-      "sourceId": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "short": "BC",
-      "hue": 8,
-      "topics": [],
-      "cves": []
     }
   ],
   "topics": [
@@ -1315,7 +1319,7 @@
       "id": "vuln",
       "label": "Vulnerabilities",
       "blurb": "Newly disclosed flaws, patches, and proof-of-concept exploit code.",
-      "count": 51
+      "count": 50
     },
     {
       "id": "breach",
@@ -1348,12 +1352,6 @@
       "count": 5
     },
     {
-      "id": "cloud",
-      "label": "Cloud & Identity",
-      "blurb": "Cloud misconfiguration, identity provider abuse, SaaS tenancy, and container security.",
-      "count": 3
-    },
-    {
       "id": "supplychain",
       "label": "Supply Chain",
       "blurb": "Compromise of packages, dependencies, build systems, and third-party providers.",
@@ -1363,6 +1361,12 @@
       "id": "policy",
       "label": "Policy & Regulation",
       "blurb": "Law, enforcement, sanctions, disclosure mandates, and government advisories.",
+      "count": 2
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud & Identity",
+      "blurb": "Cloud misconfiguration, identity provider abuse, SaaS tenancy, and container security.",
       "count": 2
     }
   ],
@@ -1405,7 +1409,7 @@
       "id": "helpnetsecurity",
       "name": "Help Net Security",
       "held": 855,
-      "last_run": "2026-11-28T17:09:57Z",
+      "last_run": "2026-11-28T23:58:40Z",
       "last_status": "not_modified",
       "newest": "2026-11-27T13:21:50Z",
       "home": "https://www.helpnetsecurity.com/",
@@ -1419,7 +1423,7 @@
       "id": "thehackernews",
       "name": "The Hacker News",
       "held": 815,
-      "last_run": "2026-11-28T17:09:56Z",
+      "last_run": "2026-11-28T23:58:39Z",
       "last_status": "ok",
       "newest": "2026-11-28T08:08:11Z",
       "home": "https://thehackernews.com/",
@@ -1432,10 +1436,10 @@
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
-      "held": 759,
-      "last_run": "2026-11-28T17:09:56Z",
+      "held": 760,
+      "last_run": "2026-11-28T23:58:39Z",
       "last_status": "ok",
-      "newest": "2026-11-28T15:32:49Z",
+      "newest": "2026-11-28T17:45:59Z",
       "home": "https://www.bleepingcomputer.com/",
       "kind": "news",
       "short": "BC",
@@ -1447,7 +1451,7 @@
       "id": "securityweek",
       "name": "SecurityWeek",
       "held": 683,
-      "last_run": "2026-11-28T17:09:56Z",
+      "last_run": "2026-11-28T23:58:40Z",
       "last_status": "not_modified",
       "newest": "2026-11-27T11:00:00Z",
       "home": "https://www.securityweek.com/",
@@ -1461,7 +1465,7 @@
       "id": "therecord",
       "name": "The Record",
       "held": 386,
-      "last_run": "2026-11-28T17:09:56Z",
+      "last_run": "2026-11-28T23:58:40Z",
       "last_status": "ok",
       "newest": "2026-11-27T14:15:00Z",
       "home": "https://therecord.media/",
@@ -1474,8 +1478,8 @@
     {
       "id": "darkreading",
       "name": "Dark Reading",
-      "held": 363,
-      "last_run": "2026-11-28T17:09:57Z",
+      "held": 365,
+      "last_run": "2026-11-28T23:58:40Z",
       "last_status": "ok",
       "newest": "2026-11-27T15:27:20Z",
       "home": "https://www.darkreading.com/",
@@ -1489,7 +1493,7 @@
       "id": "sans_isc",
       "name": "SANS ISC",
       "held": 138,
-      "last_run": "2026-11-28T17:09:59Z",
+      "last_run": "2026-11-28T23:58:43Z",
       "last_status": "ok",
       "newest": "2026-11-25T02:00:03Z",
       "home": "https://isc.sans.edu/diary.html",
@@ -1503,7 +1507,7 @@
       "id": "sans_stormcast",
       "name": "SANS Stormcast",
       "held": 95,
-      "last_run": "2026-11-28T17:10:00Z",
+      "last_run": "2026-11-28T23:58:43Z",
       "last_status": "not_modified",
       "newest": "2026-11-25T02:00:03Z",
       "home": "https://isc.sans.edu/podcastdetail.html",
@@ -1517,7 +1521,7 @@
       "id": "msrc",
       "name": "Microsoft Security",
       "held": 69,
-      "last_run": "2026-11-28T17:09:59Z",
+      "last_run": "2026-11-28T23:58:43Z",
       "last_status": "not_modified",
       "newest": "2026-11-25T18:09:06Z",
       "home": "https://www.microsoft.com/en-us/security/blog/",
@@ -1531,7 +1535,7 @@
       "id": "talos",
       "name": "Cisco Talos",
       "held": 63,
-      "last_run": "2026-11-28T17:09:57Z",
+      "last_run": "2026-11-28T23:58:41Z",
       "last_status": "not_modified",
       "newest": "2026-11-25T19:00:00Z",
       "home": "https://blog.talosintelligence.com/",
@@ -1545,7 +1549,7 @@
       "id": "unit42",
       "name": "Unit 42",
       "held": 52,
-      "last_run": "2026-11-28T17:09:57Z",
+      "last_run": "2026-11-28T23:58:41Z",
       "last_status": "not_modified",
       "newest": "2026-11-25T15:00:09Z",
       "home": "https://unit42.paloaltonetworks.com/",
@@ -1559,7 +1563,7 @@
       "id": "googletil",
       "name": "Google Threat Intelligence",
       "held": 34,
-      "last_run": "2026-11-28T17:09:59Z",
+      "last_run": "2026-11-28T23:58:43Z",
       "last_status": "ok",
       "newest": "2026-11-19T14:00:00Z",
       "home": "https://cloud.google.com/blog/topics/threat-intelligence",
@@ -1573,7 +1577,7 @@
       "id": "krebs",
       "name": "Krebs on Security",
       "held": 28,
-      "last_run": "2026-11-28T17:09:57Z",
+      "last_run": "2026-11-28T23:58:40Z",
       "last_status": "not_modified",
       "newest": "2026-11-21T00:36:39Z",
       "home": "https://krebsonsecurity.com/",
@@ -1587,7 +1591,7 @@
       "id": "projectzero",
       "name": "Project Zero",
       "held": 16,
-      "last_run": "2026-11-28T17:09:59Z",
+      "last_run": "2026-11-28T23:58:43Z",
       "last_status": "not_modified",
       "newest": "2026-11-23T08:00:00Z",
       "home": "https://projectzero.google/",
