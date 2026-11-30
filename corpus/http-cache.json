@@ -1,23 +1,23 @@
 {
   "bleepingcomputer": {
-    "checked": "2026-11-30T00:43:53Z",
-    "etag": "8eefabb03e1a4fac35e2bfb6d33a5956",
-    "last_modified": "Mon, 30 Nov 2026 00:35:11 GMT"
+    "checked": "2026-11-30T12:15:32Z",
+    "etag": "cf0a8a9dc9bc2cc48e9019569bf9e4e6",
+    "last_modified": "Mon, 30 Nov 2026 12:14:10 GMT"
   },
   "darkreading": {
-    "checked": "2026-11-30T00:43:55Z",
+    "checked": "2026-11-30T12:15:33Z",
     "etag": "",
-    "last_modified": "Mon, 30 Nov 2026 00:43:55 GMT"
+    "last_modified": "Mon, 30 Nov 2026 12:15:33 GMT"
   },
   "googletil": {
-    "checked": "2026-11-30T00:43:57Z",
+    "checked": "2026-11-30T12:15:35Z",
     "etag": "",
     "last_modified": ""
   },
   "helpnetsecurity": {
-    "checked": "2026-11-29T17:08:39Z",
+    "checked": "2026-11-30T12:15:33Z",
     "etag": "",
-    "last_modified": "Sun, 29 Nov 2026 09:46:12 GMT"
+    "last_modified": "Mon, 30 Nov 2026 12:01:35 GMT"
   },
   "krebs": {
     "checked": "2026-11-30T00:43:55Z",
@@ -35,19 +35,19 @@
     "last_modified": "Wed, 25 Nov 2026 13:56:04 GMT"
   },
   "sans_isc": {
-    "checked": "2026-11-30T00:43:58Z",
-    "etag": "W/\"19f6-66173a297bb7f\"",
-    "last_modified": "Mon, 30 Nov 2026 00:38:57 GMT"
+    "checked": "2026-11-30T12:15:36Z",
+    "etag": "W/\"19f6-6617d58080ed3\"",
+    "last_modified": "Mon, 30 Nov 2026 12:13:55 GMT"
   },
   "sans_stormcast": {
-    "checked": "2026-11-25T02:45:23Z",
-    "etag": "W/\"2dde2-661102b76f2a8\"",
-    "last_modified": "Wed, 25 Nov 2026 01:58:56 GMT"
+    "checked": "2026-11-30T12:15:36Z",
+    "etag": "W/\"2dda7-66174c0a616f5\"",
+    "last_modified": "Mon, 30 Nov 2026 01:58:56 GMT"
   },
   "securityweek": {
-    "checked": "2026-11-29T17:08:38Z",
-    "etag": "\"ff0daa177a77c0548b2f5d0724868af6\"",
-    "last_modified": "Sun, 29 Nov 2026 08:31:05 GMT"
+    "checked": "2026-11-30T12:15:33Z",
+    "etag": "\"976c828be6f61e453ad824ab25c69750\"",
+    "last_modified": "Mon, 30 Nov 2026 12:00:00 GMT"
   },
   "talos": {
     "checked": "2026-11-26T11:27:40Z",
@@ -55,12 +55,12 @@
     "last_modified": ""
   },
   "thehackernews": {
-    "checked": "2026-11-30T00:43:54Z",
+    "checked": "2026-11-30T12:15:33Z",
     "etag": "",
-    "last_modified": "Mon, 30 Nov 2026 00:39:20 GMT"
+    "last_modified": "Mon, 30 Nov 2026 12:05:10 GMT"
   },
   "therecord": {
-    "checked": "2026-11-30T00:43:54Z",
+    "checked": "2026-11-30T12:15:33Z",
     "etag": "",
     "last_modified": ""
   },
