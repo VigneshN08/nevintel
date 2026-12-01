@@ -1,23 +1,23 @@
 {
   "bleepingcomputer": {
-    "checked": "2026-11-30T12:15:32Z",
-    "etag": "cf0a8a9dc9bc2cc48e9019569bf9e4e6",
-    "last_modified": "Mon, 30 Nov 2026 12:14:10 GMT"
+    "checked": "2026-12-01T03:06:50Z",
+    "etag": "89a1a7a8f9aac768bb4bcc41fc809b11",
+    "last_modified": "Tue, 01 Dec 2026 03:06:30 GMT"
   },
   "darkreading": {
-    "checked": "2026-11-30T12:15:33Z",
+    "checked": "2026-12-01T03:06:51Z",
     "etag": "",
-    "last_modified": "Mon, 30 Nov 2026 12:15:33 GMT"
+    "last_modified": "Tue, 01 Dec 2026 03:06:51 GMT"
   },
   "googletil": {
-    "checked": "2026-11-30T12:15:35Z",
+    "checked": "2026-12-01T03:06:53Z",
     "etag": "",
     "last_modified": ""
   },
   "helpnetsecurity": {
-    "checked": "2026-11-30T12:15:33Z",
+    "checked": "2026-12-01T03:06:51Z",
     "etag": "",
-    "last_modified": "Mon, 30 Nov 2026 12:01:35 GMT"
+    "last_modified": "Mon, 30 Nov 2026 14:19:29 GMT"
   },
   "krebs": {
     "checked": "2026-11-30T00:43:55Z",
@@ -25,9 +25,9 @@
     "last_modified": "Mon, 30 Nov 2026 00:31:41 GMT"
   },
   "msrc": {
-    "checked": "2026-11-30T00:43:58Z",
-    "etag": "\"bcfa3e6a784d3110efae15d42da8c91c-gzip\"",
-    "last_modified": "Sun, 29 Nov 2026 19:01:49 GMT"
+    "checked": "2026-12-01T03:06:53Z",
+    "etag": "\"bbe0fb5fcc76b29b9c3d6fb378a48ac0-gzip\"",
+    "last_modified": "Mon, 30 Nov 2026 23:55:24 GMT"
   },
   "projectzero": {
     "checked": "2026-11-25T14:53:38Z",
@@ -35,38 +35,38 @@
     "last_modified": "Wed, 25 Nov 2026 13:56:04 GMT"
   },
   "sans_isc": {
-    "checked": "2026-11-30T12:15:36Z",
-    "etag": "W/\"19f6-6617d58080ed3\"",
-    "last_modified": "Mon, 30 Nov 2026 12:13:55 GMT"
+    "checked": "2026-12-01T03:06:53Z",
+    "etag": "W/\"1919-66189c6e21b27\"",
+    "last_modified": "Tue, 01 Dec 2026 03:03:55 GMT"
   },
   "sans_stormcast": {
-    "checked": "2026-11-30T12:15:36Z",
-    "etag": "W/\"2dda7-66174c0a616f5\"",
-    "last_modified": "Mon, 30 Nov 2026 01:58:56 GMT"
+    "checked": "2026-12-01T03:06:54Z",
+    "etag": "W/\"2dd26-66188de7c5dc5\"",
+    "last_modified": "Tue, 01 Dec 2026 01:58:56 GMT"
   },
   "securityweek": {
-    "checked": "2026-11-30T12:15:33Z",
-    "etag": "\"976c828be6f61e453ad824ab25c69750\"",
-    "last_modified": "Mon, 30 Nov 2026 12:00:00 GMT"
+    "checked": "2026-12-01T03:06:50Z",
+    "etag": "\"4a4de0740a8254564b96807ef5bcd6ec\"",
+    "last_modified": "Mon, 30 Nov 2026 18:55:46 GMT"
   },
   "talos": {
-    "checked": "2026-11-26T11:27:40Z",
-    "etag": "W/\"10e793-3KozUPPBd2dKj7l5GtsMoLdQKbU\"",
+    "checked": "2026-12-01T03:06:51Z",
+    "etag": "W/\"10e793-DMhquhxEx9esnpjNE0rE+9VF8wg\"",
     "last_modified": ""
   },
   "thehackernews": {
-    "checked": "2026-11-30T12:15:33Z",
+    "checked": "2026-12-01T03:06:50Z",
     "etag": "",
-    "last_modified": "Mon, 30 Nov 2026 12:05:10 GMT"
+    "last_modified": "Tue, 1 Dec 2026 02:09:55 GMT"
   },
   "therecord": {
-    "checked": "2026-11-30T12:15:33Z",
+    "checked": "2026-12-01T03:06:50Z",
     "etag": "",
     "last_modified": ""
   },
   "unit42": {
-    "checked": "2026-11-27T22:54:25Z",
-    "etag": "\"b8a62d2c0b5304329f6c9f5ef0cc35a6-gzip\"",
-    "last_modified": "Fri, 27 Nov 2026 17:40:52 GMT"
+    "checked": "2026-12-01T03:06:51Z",
+    "etag": "\"c69ad487e3d5359b068715bfcea45cfd-gzip\"",
+    "last_modified": "Mon, 30 Nov 2026 22:00:04 GMT"
   }
 }
