@@ -1,23 +1,23 @@
 {
   "bleepingcomputer": {
-    "checked": "2026-12-03T21:46:53Z",
-    "etag": "b42092bfff96d73eb859c266cd4f4ba9",
-    "last_modified": "Thu, 03 Dec 2026 21:39:07 GMT"
+    "checked": "2026-12-04T11:14:43Z",
+    "etag": "4e6e8e1fc098cd4be83422eb253e2fa1",
+    "last_modified": "Fri, 04 Dec 2026 11:11:28 GMT"
   },
   "darkreading": {
-    "checked": "2026-12-03T21:46:54Z",
+    "checked": "2026-12-04T11:14:44Z",
     "etag": "",
-    "last_modified": "Thu, 03 Dec 2026 21:46:54 GMT"
+    "last_modified": "Fri, 04 Dec 2026 11:14:44 GMT"
   },
   "googletil": {
-    "checked": "2026-12-03T21:46:56Z",
+    "checked": "2026-12-04T11:14:47Z",
     "etag": "",
     "last_modified": ""
   },
   "helpnetsecurity": {
-    "checked": "2026-12-03T21:46:54Z",
+    "checked": "2026-12-04T11:14:45Z",
     "etag": "",
-    "last_modified": "Thu, 03 Dec 2026 14:54:51 GMT"
+    "last_modified": "Fri, 04 Dec 2026 10:56:56 GMT"
   },
   "krebs": {
     "checked": "2026-12-02T21:59:39Z",
@@ -35,19 +35,19 @@
     "last_modified": "Tue, 01 Dec 2026 21:58:11 GMT"
   },
   "sans_isc": {
-    "checked": "2026-12-03T21:46:57Z",
-    "etag": "W/\"2490-661c1a805c265\"",
-    "last_modified": "Thu, 03 Dec 2026 21:43:55 GMT"
+    "checked": "2026-12-04T11:14:48Z",
+    "etag": "W/\"2484-661cce6e68d5d\"",
+    "last_modified": "Fri, 04 Dec 2026 11:08:55 GMT"
   },
   "sans_stormcast": {
-    "checked": "2026-12-03T21:46:57Z",
-    "etag": "W/\"2dd1e-661b11a30fe0c\"",
-    "last_modified": "Thu, 03 Dec 2026 01:58:56 GMT"
+    "checked": "2026-12-04T11:14:48Z",
+    "etag": "W/\"2dd55-661c5a3e4f5f0\"",
+    "last_modified": "Fri, 04 Dec 2026 02:29:06 GMT"
   },
   "securityweek": {
-    "checked": "2026-12-03T21:46:53Z",
-    "etag": "\"47ed2ff7bd813055f8d8ecfea1fef4b7\"",
-    "last_modified": "Thu, 03 Dec 2026 16:51:40 GMT"
+    "checked": "2026-12-04T11:14:44Z",
+    "etag": "\"d8516b02de78f954d22fd60059c64de2\"",
+    "last_modified": "Fri, 04 Dec 2026 10:51:29 GMT"
   },
   "talos": {
     "checked": "2026-12-03T21:46:54Z",
@@ -55,18 +55,18 @@
     "last_modified": ""
   },
   "thehackernews": {
-    "checked": "2026-12-03T21:46:53Z",
+    "checked": "2026-12-04T11:14:44Z",
     "etag": "",
-    "last_modified": "Thu, 3 Dec 2026 17:43:58 GMT"
+    "last_modified": "Fri, 4 Dec 2026 10:41:02 GMT"
   },
   "therecord": {
-    "checked": "2026-12-03T21:46:53Z",
+    "checked": "2026-12-04T11:14:44Z",
     "etag": "",
     "last_modified": ""
   },
   "unit42": {
-    "checked": "2026-12-03T21:46:54Z",
-    "etag": "\"5c0ebda3c548f679af838a02b24d5677-gzip\"",
-    "last_modified": "Thu, 03 Dec 2026 18:12:58 GMT"
+    "checked": "2026-12-04T11:14:45Z",
+    "etag": "\"781142aed42754c4e86a0c18cb42bb8d-gzip\"",
+    "last_modified": "Thu, 03 Dec 2026 23:00:13 GMT"
   }
 }
