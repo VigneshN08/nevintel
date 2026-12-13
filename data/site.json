@@ -1,33 +1,71 @@
 {
-  "builtAt": "2026-12-12T15:03:33Z",
-  "articles": 4978,
+  "builtAt": "2026-12-13T06:36:17Z",
+  "articles": 4980,
   "sources": 14,
-  "rendered": 4978,
+  "rendered": 4980,
   "live": {
-    "storiesToday": 26,
-    "storiesWeek": 327,
+    "storiesToday": 8,
+    "storiesWeek": 323,
     "cvesWeek": 10,
     "sourcesOk": 14,
     "sourcesTotal": 14
   },
   "lead": {
-    "id": "15777dabaecf73c1b0c898bac9704b7a",
-    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "id": "5c6824066ad9658c236c64c31692faa3",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
     "domain": "bleepingcomputer.com",
-    "snippet": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial…",
-    "author": "Sponsored by Digital.ai",
-    "date": "2026-12-12T14:10:19Z",
-    "slug": "mobile-apps-are-on-the-front-line-of-financial-cybercrime-15777dab",
+    "snippet": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game…",
+    "author": "Lawrence Abrams",
+    "date": "2026-12-12T17:50:56Z",
+    "slug": "eve-online-data-breach-exposes-players-real-world-identities-5c682406",
     "sourceId": "bleepingcomputer",
     "sourceName": "BleepingComputer",
     "sourceHome": "https://www.bleepingcomputer.com/",
     "short": "BC",
     "hue": 8,
-    "topics": [],
+    "topics": [
+      "breach"
+    ],
     "cves": []
   },
   "feed": [
+    {
+      "id": "5c6824066ad9658c236c64c31692faa3",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "domain": "bleepingcomputer.com",
+      "snippet": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game…",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-12T17:50:56Z",
+      "slug": "eve-online-data-breach-exposes-players-real-world-identities-5c682406",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "short": "BC",
+      "hue": 8,
+      "topics": [
+        "breach"
+      ],
+      "cves": []
+    },
+    {
+      "id": "ae974a2158d68d1270d254452e49d3a3",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "domain": "bleepingcomputer.com",
+      "snippet": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying…",
+      "author": "Bill Toulas",
+      "date": "2026-12-12T15:16:54Z",
+      "slug": "ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout-ae974a21",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "short": "BC",
+      "hue": 8,
+      "topics": [],
+      "cves": []
+    },
     {
       "id": "15777dabaecf73c1b0c898bac9704b7a",
       "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
@@ -1072,43 +1110,45 @@
       "hue": 150,
       "topics": [],
       "cves": []
-    },
-    {
-      "id": "930eab1436efc2c96df986715c6bb1c7",
-      "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
-      "domain": "helpnetsecurity.com",
-      "snippet": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems…",
-      "author": "Anamarija Pogorelec",
-      "date": "2026-12-11T06:00:11Z",
-      "slug": "should-organizations-be-required-to-maintain-a-human-controlled-kill-s-930eab14",
-      "sourceId": "helpnetsecurity",
-      "sourceName": "Help Net Security",
-      "sourceHome": "https://www.helpnetsecurity.com/",
-      "short": "HN",
-      "hue": 150,
-      "topics": [],
-      "cves": []
-    },
-    {
-      "id": "8958583d5f4a29f89df916000d088d02",
-      "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
-      "domain": "helpnetsecurity.com",
-      "snippet": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised…",
-      "author": "Anamarija Pogorelec",
-      "date": "2026-12-11T05:30:59Z",
-      "slug": "10-million-losses-more-common-at-firms-hit-by-both-ai-agent-and-identi-8958583d",
-      "sourceId": "helpnetsecurity",
-      "sourceName": "Help Net Security",
-      "sourceHome": "https://www.helpnetsecurity.com/",
-      "short": "HN",
-      "hue": 150,
-      "topics": [],
-      "cves": []
     }
   ],
   "rail": [
+    {
+      "id": "5c6824066ad9658c236c64c31692faa3",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "domain": "bleepingcomputer.com",
+      "snippet": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game…",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-12T17:50:56Z",
+      "slug": "eve-online-data-breach-exposes-players-real-world-identities-5c682406",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "short": "BC",
+      "hue": 8,
+      "topics": [
+        "breach"
+      ],
+      "cves": []
+    },
+    {
+      "id": "ae974a2158d68d1270d254452e49d3a3",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "domain": "bleepingcomputer.com",
+      "snippet": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying…",
+      "author": "Bill Toulas",
+      "date": "2026-12-12T15:16:54Z",
+      "slug": "ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout-ae974a21",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "short": "BC",
+      "hue": 8,
+      "topics": [],
+      "cves": []
+    },
     {
       "id": "15777dabaecf73c1b0c898bac9704b7a",
       "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
@@ -1216,47 +1256,6 @@
         "malware"
       ],
       "cves": []
-    },
-    {
-      "id": "a8f80b84465a8b236d363e1b6304a062",
-      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-      "domain": "microsoft.com",
-      "snippet": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a…",
-      "author": "Ron Pessner",
-      "date": "2026-12-12T03:20:24Z",
-      "slug": "beyond-patching-protecting-your-business-against-ai-enabled-attacks-li-a8f80b84",
-      "sourceId": "msrc",
-      "sourceName": "Microsoft Security",
-      "sourceHome": "https://www.microsoft.com/en-us/security/blog/",
-      "short": "MS",
-      "hue": 202,
-      "topics": [
-        "apt"
-      ],
-      "cves": []
-    },
-    {
-      "id": "2db0cc67e94953b6f3d248efabb687c6",
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft Defender guidance",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-      "domain": "microsoft.com",
-      "snippet": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and…",
-      "author": "Microsoft Security Research",
-      "date": "2026-12-11T21:40:18Z",
-      "slug": "critical-asp-net-and-iis-vulnerabilities-exploitation-mitigation-and-m-2db0cc67",
-      "sourceId": "msrc",
-      "sourceName": "Microsoft Security",
-      "sourceHome": "https://www.microsoft.com/en-us/security/blog/",
-      "short": "MS",
-      "hue": 202,
-      "topics": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519"
-      ]
     }
   ],
   "topics": [
@@ -1319,16 +1318,16 @@
       "count": 87
     },
     {
+      "id": "breach",
+      "label": "Data Breach",
+      "blurb": "Confirmed exposure or theft of records, and the disclosure and notification that follows.",
+      "count": 15
+    },
+    {
       "id": "malware",
       "label": "Malware",
       "blurb": "Loaders, stealers, backdoors, botnets, and the tooling behind campaigns.",
       "count": 15
-    },
-    {
-      "id": "breach",
-      "label": "Data Breach",
-      "blurb": "Confirmed exposure or theft of records, and the disclosure and notification that follows.",
-      "count": 14
     },
     {
       "id": "ransomware",
@@ -1337,15 +1336,15 @@
       "count": 8
     },
     {
-      "id": "policy",
-      "label": "Policy & Regulation",
-      "blurb": "Law, enforcement, sanctions, disclosure mandates, and government advisories.",
-      "count": 7
-    },
-    {
       "id": "apt",
       "label": "Nation-State",
       "blurb": "State-linked intrusion sets, espionage campaigns, and attribution reporting.",
+      "count": 6
+    },
+    {
+      "id": "policy",
+      "label": "Policy & Regulation",
+      "blurb": "Law, enforcement, sanctions, disclosure mandates, and government advisories.",
       "count": 6
     },
     {
@@ -1406,8 +1405,8 @@
       "id": "helpnetsecurity",
       "name": "Help Net Security",
       "held": 967,
-      "last_run": "2026-12-12T15:03:29Z",
-      "last_status": "ok",
+      "last_run": "2026-12-13T06:36:14Z",
+      "last_status": "not_modified",
       "newest": "2026-12-11T13:10:05Z",
       "home": "https://www.helpnetsecurity.com/",
       "kind": "news",
@@ -1420,7 +1419,7 @@
       "id": "thehackernews",
       "name": "The Hacker News",
       "held": 925,
-      "last_run": "2026-12-12T15:03:29Z",
+      "last_run": "2026-12-13T06:36:13Z",
       "last_status": "ok",
       "newest": "2026-12-12T11:48:35Z",
       "home": "https://thehackernews.com/",
@@ -1433,10 +1432,10 @@
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
-      "held": 890,
-      "last_run": "2026-12-12T15:03:28Z",
+      "held": 892,
+      "last_run": "2026-12-13T06:36:12Z",
       "last_status": "ok",
-      "newest": "2026-12-12T14:10:19Z",
+      "newest": "2026-12-12T17:50:56Z",
       "home": "https://www.bleepingcomputer.com/",
       "kind": "news",
       "short": "BC",
@@ -1448,8 +1447,8 @@
       "id": "securityweek",
       "name": "SecurityWeek",
       "held": 775,
-      "last_run": "2026-12-12T15:03:29Z",
-      "last_status": "ok",
+      "last_run": "2026-12-13T06:36:13Z",
+      "last_status": "not_modified",
       "newest": "2026-12-12T10:06:50Z",
       "home": "https://www.securityweek.com/",
       "kind": "news",
@@ -1462,7 +1461,7 @@
       "id": "therecord",
       "name": "The Record",
       "held": 441,
-      "last_run": "2026-12-12T15:03:29Z",
+      "last_run": "2026-12-13T06:36:13Z",
       "last_status": "ok",
       "newest": "2026-12-11T21:22:00Z",
       "home": "https://therecord.media/",
@@ -1476,7 +1475,7 @@
       "id": "darkreading",
       "name": "Dark Reading",
       "held": 412,
-      "last_run": "2026-12-12T15:03:29Z",
+      "last_run": "2026-12-13T06:36:14Z",
       "last_status": "ok",
       "newest": "2026-12-11T21:13:30Z",
       "home": "https://www.darkreading.com/",
@@ -1490,7 +1489,7 @@
       "id": "sans_isc",
       "name": "SANS ISC",
       "held": 169,
-      "last_run": "2026-12-12T15:03:32Z",
+      "last_run": "2026-12-13T06:36:16Z",
       "last_status": "ok",
       "newest": "2026-12-11T18:57:58Z",
       "home": "https://isc.sans.edu/diary.html",
@@ -1504,7 +1503,7 @@
       "id": "sans_stormcast",
       "name": "SANS Stormcast",
       "held": 105,
-      "last_run": "2026-12-12T15:03:32Z",
+      "last_run": "2026-12-13T06:36:17Z",
       "last_status": "not_modified",
       "newest": "2026-12-11T02:00:03Z",
       "home": "https://isc.sans.edu/podcastdetail.html",
@@ -1518,8 +1517,8 @@
       "id": "msrc",
       "name": "Microsoft Security",
       "held": 79,
-      "last_run": "2026-12-12T15:03:32Z",
-      "last_status": "ok",
+      "last_run": "2026-12-13T06:36:16Z",
+      "last_status": "not_modified",
       "newest": "2026-12-12T03:20:24Z",
       "home": "https://www.microsoft.com/en-us/security/blog/",
       "kind": "research",
@@ -1532,7 +1531,7 @@
       "id": "talos",
       "name": "Cisco Talos",
       "held": 70,
-      "last_run": "2026-12-12T15:03:29Z",
+      "last_run": "2026-12-13T06:36:14Z",
       "last_status": "not_modified",
       "newest": "2026-12-11T01:30:30Z",
       "home": "https://blog.talosintelligence.com/",
@@ -1546,7 +1545,7 @@
       "id": "unit42",
       "name": "Unit 42",
       "held": 62,
-      "last_run": "2026-12-12T15:03:29Z",
+      "last_run": "2026-12-13T06:36:14Z",
       "last_status": "ok",
       "newest": "2026-12-09T22:30:29Z",
       "home": "https://unit42.paloaltonetworks.com/",
@@ -1560,7 +1559,7 @@
       "id": "googletil",
       "name": "Google Threat Intelligence",
       "held": 35,
-      "last_run": "2026-12-12T15:03:32Z",
+      "last_run": "2026-12-13T06:36:16Z",
       "last_status": "ok",
       "newest": "2026-12-10T10:00:00Z",
       "home": "https://cloud.google.com/blog/topics/threat-intelligence",
@@ -1574,7 +1573,7 @@
       "id": "krebs",
       "name": "Krebs on Security",
       "held": 31,
-      "last_run": "2026-12-12T15:03:29Z",
+      "last_run": "2026-12-13T06:36:14Z",
       "last_status": "not_modified",
       "newest": "2026-12-11T13:07:34Z",
       "home": "https://krebsonsecurity.com/",
@@ -1588,7 +1587,7 @@
       "id": "projectzero",
       "name": "Project Zero",
       "held": 17,
-      "last_run": "2026-12-12T15:03:32Z",
+      "last_run": "2026-12-13T06:36:16Z",
       "last_status": "not_modified",
       "newest": "2026-12-10T08:00:00Z",
       "home": "https://projectzero.google/",
