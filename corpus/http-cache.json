@@ -1,23 +1,23 @@
 {
   "bleepingcomputer": {
-    "checked": "2026-12-17T23:51:20Z",
-    "etag": "71732e5a0382c34ea280ae8c7ae97d7a",
-    "last_modified": "Thu, 17 Dec 2026 23:48:55 GMT"
+    "checked": "2026-12-18T05:52:30Z",
+    "etag": "d43081bf9f3db52d0ae56b400874c764",
+    "last_modified": "Fri, 18 Dec 2026 05:49:05 GMT"
   },
   "darkreading": {
-    "checked": "2026-12-17T23:51:21Z",
+    "checked": "2026-12-18T05:52:31Z",
     "etag": "",
-    "last_modified": "Thu, 17 Dec 2026 23:51:21 GMT"
+    "last_modified": "Fri, 18 Dec 2026 05:52:31 GMT"
   },
   "googletil": {
-    "checked": "2026-12-17T23:51:23Z",
+    "checked": "2026-12-18T05:52:33Z",
     "etag": "",
     "last_modified": ""
   },
   "helpnetsecurity": {
-    "checked": "2026-12-17T19:16:21Z",
+    "checked": "2026-12-18T05:52:31Z",
     "etag": "",
-    "last_modified": "Thu, 17 Dec 2026 14:39:18 GMT"
+    "last_modified": "Fri, 18 Dec 2026 05:30:07 GMT"
   },
   "krebs": {
     "checked": "2026-12-17T23:51:21Z",
@@ -35,14 +35,14 @@
     "last_modified": "Tue, 15 Dec 2026 22:54:01 GMT"
   },
   "sans_isc": {
-    "checked": "2026-12-17T23:51:25Z",
-    "etag": "W/\"1ca3-662dd08c64228\"",
-    "last_modified": "Thu, 17 Dec 2026 23:48:54 GMT"
+    "checked": "2026-12-18T05:52:34Z",
+    "etag": "W/\"1de1-662e2108b5559\"",
+    "last_modified": "Fri, 18 Dec 2026 05:48:59 GMT"
   },
   "sans_stormcast": {
-    "checked": "2026-12-17T06:32:32Z",
-    "etag": "W/\"2dc88-662cb81163179\"",
-    "last_modified": "Thu, 17 Dec 2026 02:54:03 GMT"
+    "checked": "2026-12-18T05:52:34Z",
+    "etag": "W/\"2dc39-662dfc29e2e33\"",
+    "last_modified": "Fri, 18 Dec 2026 03:04:02 GMT"
   },
   "securityweek": {
     "checked": "2026-12-17T19:16:20Z",
@@ -55,12 +55,12 @@
     "last_modified": ""
   },
   "thehackernews": {
-    "checked": "2026-12-17T23:51:20Z",
+    "checked": "2026-12-18T05:52:31Z",
     "etag": "",
-    "last_modified": "Thu, 17 Dec 2026 23:25:52 GMT"
+    "last_modified": "Fri, 18 Dec 2026 05:30:58 GMT"
   },
   "therecord": {
-    "checked": "2026-12-17T23:51:20Z",
+    "checked": "2026-12-18T05:52:31Z",
     "etag": "",
     "last_modified": ""
   },
