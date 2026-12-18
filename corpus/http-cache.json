@@ -1,16 +1,16 @@
 {
   "bleepingcomputer": {
-    "checked": "2026-12-18T19:14:05Z",
-    "etag": "8301c736224319bfd82be2d74fbfa6af",
-    "last_modified": "Fri, 18 Dec 2026 19:13:22 GMT"
+    "checked": "2026-12-18T23:52:27Z",
+    "etag": "817d94990b8d03509172a7b0bef7d83a",
+    "last_modified": "Fri, 18 Dec 2026 23:46:59 GMT"
   },
   "darkreading": {
-    "checked": "2026-12-18T19:14:06Z",
+    "checked": "2026-12-18T23:52:27Z",
     "etag": "",
-    "last_modified": "Fri, 18 Dec 2026 19:14:06 GMT"
+    "last_modified": "Fri, 18 Dec 2026 23:52:27 GMT"
   },
   "googletil": {
-    "checked": "2026-12-18T19:14:08Z",
+    "checked": "2026-12-18T23:52:29Z",
     "etag": "",
     "last_modified": ""
   },
@@ -35,9 +35,9 @@
     "last_modified": "Fri, 18 Dec 2026 18:03:32 GMT"
   },
   "sans_isc": {
-    "checked": "2026-12-18T19:14:10Z",
-    "etag": "W/\"1de1-662ed3d3efd6c\"",
-    "last_modified": "Fri, 18 Dec 2026 19:08:54 GMT"
+    "checked": "2026-12-18T23:52:31Z",
+    "etag": "W/\"1de1-662f1269015a0\"",
+    "last_modified": "Fri, 18 Dec 2026 23:48:53 GMT"
   },
   "sans_stormcast": {
     "checked": "2026-12-18T05:52:34Z",
@@ -50,23 +50,23 @@
     "last_modified": "Fri, 18 Dec 2026 14:50:50 GMT"
   },
   "talos": {
-    "checked": "2026-12-17T23:51:21Z",
-    "etag": "W/\"9035b-yI5plDm0jQC2Z3h4gy8HaLJs4BQ\"",
+    "checked": "2026-12-18T23:52:28Z",
+    "etag": "W/\"9035b-RmRgaITLSJlK/CPy6L5mq5F03Ds\"",
     "last_modified": ""
   },
   "thehackernews": {
-    "checked": "2026-12-18T19:14:05Z",
+    "checked": "2026-12-18T23:52:27Z",
     "etag": "",
-    "last_modified": "Fri, 18 Dec 2026 19:01:16 GMT"
+    "last_modified": "Fri, 18 Dec 2026 23:49:07 GMT"
   },
   "therecord": {
-    "checked": "2026-12-18T19:14:05Z",
+    "checked": "2026-12-18T23:52:27Z",
     "etag": "",
     "last_modified": ""
   },
   "unit42": {
-    "checked": "2026-12-18T19:14:07Z",
-    "etag": "\"b7f89f67fd64e7a9e36dd0dc888f02a7-gzip\"",
-    "last_modified": "Fri, 18 Dec 2026 18:47:27 GMT"
+    "checked": "2026-12-18T23:52:28Z",
+    "etag": "\"88c626105ea846032a01d55354f1e2c0-gzip\"",
+    "last_modified": "Fri, 18 Dec 2026 19:40:08 GMT"
   }
 }
