@@ -1,23 +1,23 @@
 {
   "bleepingcomputer": {
-    "checked": "2026-12-19T05:41:43Z",
-    "etag": "4974b81edcc3ffa51e99e7a9fdbe5c63",
-    "last_modified": "Sat, 19 Dec 2026 05:37:08 GMT"
+    "checked": "2026-12-19T12:43:41Z",
+    "etag": "baf67aa5c941caaf13b2f1fce181b186",
+    "last_modified": "Sat, 19 Dec 2026 12:37:19 GMT"
   },
   "darkreading": {
-    "checked": "2026-12-19T05:41:44Z",
+    "checked": "2026-12-19T12:43:43Z",
     "etag": "",
-    "last_modified": "Sat, 19 Dec 2026 05:41:44 GMT"
+    "last_modified": "Sat, 19 Dec 2026 12:43:43 GMT"
   },
   "googletil": {
-    "checked": "2026-12-19T05:41:46Z",
+    "checked": "2026-12-19T12:43:45Z",
     "etag": "",
     "last_modified": ""
   },
   "helpnetsecurity": {
-    "checked": "2026-12-18T19:14:06Z",
+    "checked": "2026-12-19T12:43:43Z",
     "etag": "",
-    "last_modified": "Fri, 18 Dec 2026 14:05:00 GMT"
+    "last_modified": "Sat, 19 Dec 2026 06:20:40 GMT"
   },
   "krebs": {
     "checked": "2026-12-19T05:41:44Z",
@@ -35,9 +35,9 @@
     "last_modified": "Fri, 18 Dec 2026 18:03:32 GMT"
   },
   "sans_isc": {
-    "checked": "2026-12-19T05:41:47Z",
-    "etag": "W/\"1de1-662f60a44ff5a\"",
-    "last_modified": "Sat, 19 Dec 2026 05:38:54 GMT"
+    "checked": "2026-12-19T12:43:46Z",
+    "etag": "W/\"1de1-662fbe852f4f3\"",
+    "last_modified": "Sat, 19 Dec 2026 12:38:54 GMT"
   },
   "sans_stormcast": {
     "checked": "2026-12-18T05:52:34Z",
@@ -45,9 +45,9 @@
     "last_modified": "Fri, 18 Dec 2026 03:04:02 GMT"
   },
   "securityweek": {
-    "checked": "2026-12-18T19:14:05Z",
-    "etag": "\"a45e9924bcda6b633a9a30275c20338c\"",
-    "last_modified": "Fri, 18 Dec 2026 14:50:50 GMT"
+    "checked": "2026-12-19T12:43:42Z",
+    "etag": "\"4976491ec262be184d573571c8ac12fc\"",
+    "last_modified": "Sat, 19 Dec 2026 12:24:32 GMT"
   },
   "talos": {
     "checked": "2026-12-18T23:52:28Z",
@@ -55,12 +55,12 @@
     "last_modified": ""
   },
   "thehackernews": {
-    "checked": "2026-12-19T05:41:43Z",
+    "checked": "2026-12-19T12:43:42Z",
     "etag": "",
-    "last_modified": "Sat, 19 Dec 2026 05:13:06 GMT"
+    "last_modified": "Sat, 19 Dec 2026 12:29:36 GMT"
   },
   "therecord": {
-    "checked": "2026-12-19T05:41:44Z",
+    "checked": "2026-12-19T12:43:42Z",
     "etag": "",
     "last_modified": ""
   },
