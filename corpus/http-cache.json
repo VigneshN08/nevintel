@@ -1,28 +1,28 @@
 {
   "bleepingcomputer": {
-    "checked": "2026-12-20T18:47:57Z",
-    "etag": "e88e1acb87f9feeceebd405b56ec7d9c",
-    "last_modified": "Sun, 20 Dec 2026 18:43:33 GMT"
+    "checked": "2026-12-20T23:48:53Z",
+    "etag": "ec453baa30c3b5933e788c0b4ecee2df",
+    "last_modified": "Sun, 20 Dec 2026 23:43:41 GMT"
   },
   "darkreading": {
-    "checked": "2026-12-20T18:47:57Z",
+    "checked": "2026-12-20T23:48:55Z",
     "etag": "",
-    "last_modified": "Sun, 20 Dec 2026 18:47:57 GMT"
+    "last_modified": "Sun, 20 Dec 2026 23:48:55 GMT"
   },
   "googletil": {
-    "checked": "2026-12-20T18:47:59Z",
+    "checked": "2026-12-20T23:48:57Z",
     "etag": "",
     "last_modified": ""
   },
   "helpnetsecurity": {
-    "checked": "2026-12-20T18:47:57Z",
+    "checked": "2026-12-20T23:48:55Z",
     "etag": "",
-    "last_modified": "Sun, 20 Dec 2026 13:02:19 GMT"
+    "last_modified": "Sun, 20 Dec 2026 23:12:25 GMT"
   },
   "krebs": {
-    "checked": "2026-12-20T12:50:07Z",
+    "checked": "2026-12-20T23:48:55Z",
     "etag": "",
-    "last_modified": "Sun, 20 Dec 2026 12:40:03 GMT"
+    "last_modified": "Sun, 20 Dec 2026 23:39:59 GMT"
   },
   "msrc": {
     "checked": "2026-12-18T19:14:09Z",
@@ -35,9 +35,9 @@
     "last_modified": "Fri, 18 Dec 2026 18:03:32 GMT"
   },
   "sans_isc": {
-    "checked": "2026-12-20T18:48:00Z",
-    "etag": "W/\"1de1-663150ecb6ca0\"",
-    "last_modified": "Sun, 20 Dec 2026 18:39:13 GMT"
+    "checked": "2026-12-20T23:48:58Z",
+    "etag": "W/\"1de1-66319417701a4\"",
+    "last_modified": "Sun, 20 Dec 2026 23:39:43 GMT"
   },
   "sans_stormcast": {
     "checked": "2026-12-18T05:52:34Z",
@@ -55,12 +55,12 @@
     "last_modified": ""
   },
   "thehackernews": {
-    "checked": "2026-12-20T18:47:57Z",
+    "checked": "2026-12-20T23:48:53Z",
     "etag": "",
-    "last_modified": "Sun, 20 Dec 2026 18:21:51 GMT"
+    "last_modified": "Sun, 20 Dec 2026 23:39:44 GMT"
   },
   "therecord": {
-    "checked": "2026-12-20T18:47:57Z",
+    "checked": "2026-12-20T23:48:54Z",
     "etag": "",
     "last_modified": ""
   },
