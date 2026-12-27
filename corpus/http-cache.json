@@ -1,16 +1,16 @@
 {
   "bleepingcomputer": {
-    "checked": "2026-12-27T09:23:49Z",
-    "etag": "3993526bbc17e8a4fbbf2612d4895796",
-    "last_modified": "Sun, 27 Dec 2026 09:19:32 GMT"
+    "checked": "2026-12-27T17:05:15Z",
+    "etag": "d854fbe65721d14b725bb7a0726df644",
+    "last_modified": "Sun, 27 Dec 2026 17:01:01 GMT"
   },
   "darkreading": {
-    "checked": "2026-12-27T09:23:50Z",
+    "checked": "2026-12-27T17:05:17Z",
     "etag": "",
-    "last_modified": "Sun, 27 Dec 2026 09:23:50 GMT"
+    "last_modified": "Sun, 27 Dec 2026 17:05:17 GMT"
   },
   "googletil": {
-    "checked": "2026-12-27T09:23:52Z",
+    "checked": "2026-12-27T17:05:19Z",
     "etag": "",
     "last_modified": ""
   },
@@ -20,9 +20,9 @@
     "last_modified": "Sat, 26 Dec 2026 08:57:12 GMT"
   },
   "krebs": {
-    "checked": "2026-12-27T01:53:16Z",
+    "checked": "2026-12-27T17:05:17Z",
     "etag": "",
-    "last_modified": "Sun, 27 Dec 2026 01:44:06 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:48:03 GMT"
   },
   "msrc": {
     "checked": "2026-12-24T00:45:45Z",
@@ -35,9 +35,9 @@
     "last_modified": "Wed, 23 Dec 2026 02:21:52 GMT"
   },
   "sans_isc": {
-    "checked": "2026-12-27T09:23:54Z",
-    "etag": "W/\"1ec0-6639a0bc09abc\"",
-    "last_modified": "Sun, 27 Dec 2026 09:18:53 GMT"
+    "checked": "2026-12-27T17:05:20Z",
+    "etag": "W/\"1e3d-663a08b121d6e\"",
+    "last_modified": "Sun, 27 Dec 2026 17:03:59 GMT"
   },
   "sans_stormcast": {
     "checked": "2026-12-23T02:53:10Z",
@@ -50,17 +50,17 @@
     "last_modified": "Fri, 25 Dec 2026 12:33:51 GMT"
   },
   "talos": {
-    "checked": "2026-12-25T21:33:33Z",
-    "etag": "W/\"9035b-fz3Fh3jiQUnNXthG6gVVh1phDOk\"",
+    "checked": "2026-12-27T17:05:17Z",
+    "etag": "W/\"9035b-kemePLne+qUvoIjyPTAV0omSY/E\"",
     "last_modified": ""
   },
   "thehackernews": {
-    "checked": "2026-12-27T09:23:49Z",
+    "checked": "2026-12-27T17:05:16Z",
     "etag": "",
-    "last_modified": "Sun, 27 Dec 2026 08:29:01 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:27:25 GMT"
   },
   "therecord": {
-    "checked": "2026-12-27T09:23:49Z",
+    "checked": "2026-12-27T17:05:16Z",
     "etag": "",
     "last_modified": ""
   },
