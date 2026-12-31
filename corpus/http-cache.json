@@ -1,16 +1,16 @@
 {
   "bleepingcomputer": {
-    "checked": "2026-12-30T19:52:39Z",
-    "etag": "d4ba1a65cb224a5832558c739b7a2693",
-    "last_modified": "Wed, 30 Dec 2026 19:46:25 GMT"
+    "checked": "2026-12-31T01:17:18Z",
+    "etag": "b9de1f9919e74a415c586682c55cc3a5",
+    "last_modified": "Thu, 31 Dec 2026 01:11:33 GMT"
   },
   "darkreading": {
-    "checked": "2026-12-30T19:52:40Z",
+    "checked": "2026-12-31T01:17:19Z",
     "etag": "",
-    "last_modified": "Wed, 30 Dec 2026 19:52:40 GMT"
+    "last_modified": "Thu, 31 Dec 2026 01:17:19 GMT"
   },
   "googletil": {
-    "checked": "2026-12-30T19:52:42Z",
+    "checked": "2026-12-31T01:17:21Z",
     "etag": "",
     "last_modified": ""
   },
@@ -25,9 +25,9 @@
     "last_modified": "Tue, 29 Dec 2026 23:17:21 GMT"
   },
   "msrc": {
-    "checked": "2026-12-29T03:11:59Z",
-    "etag": "\"efac9c6de0db9b81eb344f4ff1aa0c0e-gzip\"",
-    "last_modified": "Mon, 28 Dec 2026 19:36:55 GMT"
+    "checked": "2026-12-31T01:17:22Z",
+    "etag": "\"f5932d21ab557d0cd5a243244716be8e-gzip\"",
+    "last_modified": "Wed, 30 Dec 2026 23:08:53 GMT"
   },
   "projectzero": {
     "checked": "2026-12-23T02:53:09Z",
@@ -35,9 +35,9 @@
     "last_modified": "Wed, 23 Dec 2026 02:21:52 GMT"
   },
   "sans_isc": {
-    "checked": "2026-12-30T19:52:44Z",
-    "etag": "W/\"1c4d-663df324ec8c5\"",
-    "last_modified": "Wed, 30 Dec 2026 19:48:53 GMT"
+    "checked": "2026-12-31T01:17:23Z",
+    "etag": "W/\"1c4d-663e3bca488b4\"",
+    "last_modified": "Thu, 31 Dec 2026 01:13:53 GMT"
   },
   "sans_stormcast": {
     "checked": "2026-12-29T21:30:52Z",
@@ -55,18 +55,18 @@
     "last_modified": ""
   },
   "thehackernews": {
-    "checked": "2026-12-30T19:52:39Z",
+    "checked": "2026-12-31T01:17:18Z",
     "etag": "",
-    "last_modified": "Wed, 30 Dec 2026 19:03:04 GMT"
+    "last_modified": "Thu, 31 Dec 2026 00:18:44 GMT"
   },
   "therecord": {
-    "checked": "2026-12-30T19:52:39Z",
+    "checked": "2026-12-31T01:17:19Z",
     "etag": "",
     "last_modified": ""
   },
   "unit42": {
-    "checked": "2026-12-29T21:30:49Z",
-    "etag": "\"8142609af1d7a00107af80f459e5ffc5-gzip\"",
-    "last_modified": "Tue, 29 Dec 2026 19:31:51 GMT"
+    "checked": "2026-12-31T01:17:20Z",
+    "etag": "\"1be6d71c790e521d0167f97a16f6b551-gzip\"",
+    "last_modified": "Wed, 30 Dec 2026 21:00:43 GMT"
   }
 }
